@@ -1,0 +1,22 @@
+# dependências
+node_modules/
+
+# build
+build/
+
+# variáveis de ambiente (não commitar chaves Firebase!)
+.env
+.env.local
+.env.production
+
+# editor
+.vscode/
+.idea/
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-error.log*
